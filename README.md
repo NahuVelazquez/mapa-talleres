@@ -4,6 +4,8 @@ Sitio web que reúne talleres, clases y espacios culturales de la zona en un cat
 
 **[Ver la demo en vivo](https://nahuvelazquez.github.io/mapa-talleres/mapa.html)**
 
+> **Es un prototipo de front-end.** Fue hecho como maqueta para un trabajo práctico: los talleres, las direcciones y los teléfonos son datos de ejemplo cargados en el código, y no hay base de datos ni servidor. El formulario de carga de talleres y las pantallas de inicio de sesión y registro no guardan datos.
+
 ![Captura del mapa de talleres](docs/captura.png)
 
 ## Qué se puede hacer
@@ -12,8 +14,6 @@ Sitio web que reúne talleres, clases y espacios culturales de la zona en un cat
 - **Ver dónde queda:** al tocar una tarjeta, el mapa vuela hasta el marcador del taller y abre su ventana con los datos.
 - **Ir del mapa al catálogo:** al tocar un marcador, se resalta y expande su tarjeta en la lista.
 - **Buscar:** el buscador filtra las tarjetas y los marcadores a medida que se escribe (por ejemplo, "guitarra").
-
-Los talleres, direcciones y teléfonos son datos de ejemplo.
 
 ## Tecnologías
 
